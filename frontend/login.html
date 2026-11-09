@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · A-Store Anáhuac Cancún</title>
+  <meta name="description" content="Inicia sesión en A-Store, la tienda oficial de merch de la Universidad Anáhuac Cancún.">
+  <link rel="icon" type="image/webp" href="img/logos/A%20naranja.webp">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="acceso acceso--login">
+  <main class="tarjeta">
+    <img class="tarjeta__logo" src="img/logos/logoAnahuac1.png" alt="A-Store" width="786" height="209">
+
+    <h1>Iniciar sesión</h1>
+    <p class="tarjeta__subtitulo">Bienvenido a la tienda oficial de Anáhuac Cancún.</p>
+
+    <div id="aviso" class="aviso aviso--error" role="alert" hidden></div>
+
+    <form id="formulario" novalidate>
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email"
+               placeholder="nombre@correo.com" required autofocus>
+        <p class="campo__error" id="error-email" hidden></p>
+      </div>
+
+      <div class="campo">
+        <label for="password">Contraseña</label>
+        <div class="campo__control">
+          <input id="password" name="password" type="password" autocomplete="current-password"
+                 placeholder="Tu contraseña" required>
+          <button type="button" class="campo__ojo" id="ver-password" aria-label="Mostrar contraseña" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+        <p class="campo__error" id="error-password" hidden></p>
+      </div>
+
+      <button type="submit" class="boton boton--primario" id="enviar">
+        <span class="boton__spinner" hidden></span>
+        <span class="boton__texto">Entrar</span>
+      </button>
+    </form>
+
+    <div class="separador"><span>o</span></div>
+
+    <button type="button" class="boton boton--secundario" id="invitado">Explorar como invitado</button>
+
+    <p class="tarjeta__pie">¿Aún no tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    <p class="tarjeta__legal">Universidad Anáhuac Cancún</p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/formularios.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

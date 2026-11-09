@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pago · A-Store Anáhuac Cancún</title>
+  <script src="js/guardia.js"></script>
+  <link rel="icon" type="image/webp" href="img/logos/A%20naranja.webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="tienda pago">
+  <header class="barra barra--simple">
+    <a class="barra__logo" href="dashboard.html" aria-label="A-Store, volver a la tienda">
+      <img src="img/logos/logoAnahuac1.png" alt="A-Store" width="786" height="209">
+    </a>
+    <a class="volver" href="dashboard.html">← Volver a la tienda</a>
+  </header>
+
+  <main class="pago__principal" id="contenido">
+    <div aria-hidden="true">
+      <div class="esq-cabecera"><div class="esq esq--titulo"></div></div>
+      <div class="esq-pagina">
+        <div class="esq-tarjeta" style="min-height:360px"><div class="esq esq--linea esq--media"></div><div class="esq esq--linea"></div><div class="esq esq--linea"></div><div class="esq esq--linea esq--corta"></div></div>
+        <div class="esq-tarjeta" style="min-height:200px"><div class="esq esq--linea esq--media"></div><div class="esq esq--linea"></div><div class="esq esq--linea esq--corta"></div></div>
+      </div>
+    </div>
+    <p class="solo-lector" role="status">Cargando tu carrito…</p>
+  </main>
+
+  <footer class="pie-legal">
+    <p>Proyecto escolar: el pago es una simulación, no se realiza ningún cargo real.</p>
+  </footer>
+
+  <div class="avisos" id="avisos" popover="manual" aria-live="polite" role="status"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utilidades.js"></script>
+  <script src="js/formularios.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

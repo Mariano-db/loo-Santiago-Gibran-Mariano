@@ -1,0 +1,15 @@
+/* ===== Paginas de error (404) ===== */
+.error-pagina {
+  min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px;
+  background: var(--gris-fondo);
+}
+.error { width: min(100%, 520px); text-align: center; }
+.error__logo { height: 48px; width: auto; margin: 0 auto 28px; }
+.error__codigo {
+  margin: 0; font-size: clamp(5rem, 22vw, 8rem); font-weight: 800; line-height: 1;
+  color: var(--naranja-fuerte); letter-spacing: -0.04em;
+}
+.error h1 { margin: 8px 0 8px; font-size: 1.6rem; }
+.error__texto { margin: 0 0 26px; color: var(--gris-texto); }
+.error__acciones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.error__acciones .boton { width: auto; min-width: 180px; text-decoration: none; }

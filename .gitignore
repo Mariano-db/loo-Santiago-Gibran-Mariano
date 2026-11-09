@@ -1,0 +1,37 @@
+# ===== Datos sensibles =====
+# Cuentas de prueba y contrasenas de ejemplo: no subir nunca.
+backend/credenciales-prueba.md
+
+# Datos personales que genera la tienda al usarse (correos, hashes, compras, ID escolar).
+backend/data/usuarios.json
+backend/data/pedidos.json
+backend/data/devoluciones.json
+backend/data/alertas.json
+
+# Variables y llaves, por si se agregan despues.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+
+# ===== Archivos generados =====
+out/
+*.class
+__pycache__/
+*.pyc
+
+# ===== Editor y sistema =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Material que no se publica =====
+# Pruebas automaticas locales (se corren con: python3 pruebas/seguridad_api.py)
+pruebas/
+
+# Fotos originales de productos (pesadas); la web usa las versiones optimizadas.
+frontend/img/productos/_originales/
+frontend/img/backgraund/loginBackground.jpg

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda · A-Store Anáhuac Cancún</title>
+  <meta name="description" content="Merch oficial de la Universidad Anáhuac Cancún.">
+  <script src="js/guardia.js"></script>
+  <link rel="icon" type="image/webp" href="img/logos/A%20naranja.webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="tienda">
+  <a class="saltar" href="#catalogo">Saltar al catálogo</a>
+
+  <header class="barra">
+    <a class="barra__logo" href="dashboard.html" aria-label="A-Store, inicio">
+      <img src="img/logos/logoAnahuac1.png" alt="A-Store" width="786" height="209">
+    </a>
+
+    <form class="buscador" role="search" id="formulario-busqueda">
+      <label class="solo-lector" for="buscar">Buscar productos</label>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="buscar" type="search" placeholder="Buscar productos" autocomplete="off">
+    </form>
+
+    <div class="barra__acciones">
+      <button type="button" class="carrito-boton" id="abrir-carrito" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+        <span class="insignia" id="contador" hidden>0</span>
+      </button>
+
+      <div class="usuario">
+        <button type="button" class="usuario__boton" id="boton-usuario" aria-haspopup="true" aria-expanded="false" aria-controls="menu-usuario">
+          <span class="avatar" id="avatar" aria-hidden="true"></span>
+          <span class="usuario__nombre" id="nombre-usuario"></span>
+          <svg class="usuario__flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="menu" id="menu-usuario" hidden>
+          <div class="menu__cabecera">
+            <strong id="menu-nombre"></strong>
+            <span id="menu-detalle"></span>
+          </div>
+          <a class="menu__opcion" id="enlace-pedidos" href="pedidos.html" hidden>Mis pedidos</a>
+          <a class="menu__opcion" id="enlace-admin" href="admin.html" hidden>Panel de administrador</a>
+          <button type="button" class="menu__opcion" id="accion-sesion"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="banner-invitado" id="banner-invitado" hidden>
+    <p>Estás explorando como invitado: puedes ver y buscar productos, pero para comprar necesitas una cuenta.</p>
+    <div>
+      <a class="boton boton--primario boton--chico" href="registro.html">Crear cuenta</a>
+      <a class="boton boton--secundario boton--chico" href="login.html">Iniciar sesión</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="portada__texto">
+        <p class="portada__etiqueta">Tienda oficial</p>
+        <h1 id="titulo-portada">Merch Anáhuac Cancún</h1>
+        <p>Ropa, termos, papelería y más con el orgullo de la Universidad Anahuac Cancún.</p>
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo" aria-label="Catálogo">
+      <div class="herramientas">
+        <div class="chips" id="categorias" role="group" aria-label="Categorías">
+          <div class="chips--cargando" aria-hidden="true"><div class="esq"></div><div class="esq"></div><div class="esq"></div><div class="esq"></div></div>
+        </div>
+        <div class="orden">
+          <label for="orden">Ordenar por</label>
+          <select id="orden">
+            <option value="relevancia">Destacados</option>
+            <option value="precio-asc">Precio: menor a mayor</option>
+            <option value="precio-desc">Precio: mayor a menor</option>
+            <option value="nombre">Nombre (A-Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="resumen" id="resumen" aria-live="polite">Cargando catálogo…</p>
+      <div class="rejilla" id="productos"><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div><div class="producto producto--cargando" aria-hidden="true"><div class="imagen"></div><div class="producto__cuerpo"><p class="linea-falsa"></p><p class="linea-falsa linea-falsa--corta"></p></div></div></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <img src="img/logos/A%20naranja.webp" alt="" width="40" height="40">
+    <p>A-Store · Universidad Anáhuac Cancún</p>
+  </footer>
+
+  <!-- Detalle de producto -->
+  <dialog class="modal" id="modal-producto" aria-labelledby="modal-titulo">
+    <button type="button" class="modal__cerrar" data-cerrar aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal__contenido" id="modal-contenido"></div>
+  </dialog>
+
+  <!-- Carrito -->
+  <dialog class="panel" id="panel-carrito" aria-labelledby="panel-titulo">
+    <div class="panel__cabecera">
+      <h2 id="panel-titulo">Tu carrito</h2>
+      <button type="button" class="modal__cerrar modal__cerrar--panel" data-cerrar aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="panel__cuerpo" id="carrito-cuerpo"></div>
+    <div class="panel__pie" id="carrito-pie"></div>
+  </dialog>
+
+  <div class="avisos" id="avisos" popover="manual" aria-live="polite" role="status"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utilidades.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

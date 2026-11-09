@@ -1,0 +1,68 @@
+/* ===== Mis pedidos ===== */
+.pedidos__lista { display: grid; gap: 16px; list-style: none; margin: 0; padding: 0; }
+
+.pedido { background: #fff; border: 1px solid #e7e5e4; border-radius: 16px; overflow: hidden; }
+
+.pedido__cabecera {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center; padding: 18px 20px;
+}
+.pedido__titulo { margin: 0; font-size: 1.1rem; }
+.pedido__fecha { margin: 2px 0 0; font-size: 0.88rem; color: var(--gris-texto); }
+.pedido__total { margin: 0; font-size: 1.2rem; font-weight: 800; text-align: right; }
+
+.estado {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+}
+.estado--PENDIENTE { background: #fef3c7; color: #78350f; }
+.estado--PAGADO { background: #e0f2fe; color: #0c4a6e; }
+.estado--PREPARANDO { background: #ede9fe; color: #4c1d95; }
+.estado--LISTO_PARA_RECOGER { background: var(--naranja-suave); color: var(--naranja-oscuro); }
+.estado--ENTREGADO { background: #e7f6ec; color: #14532d; }
+.estado--CANCELADO { background: #fee2e2; color: #7f1d1d; }
+
+/* Progreso */
+.progreso {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; list-style: none; margin: 0; padding: 0 20px 16px;
+}
+.progreso li {
+  position: relative; padding-top: 14px; font-size: 0.75rem; font-weight: 600; color: #8a8a8a; text-align: center;
+}
+.progreso li::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; border-radius: 999px; background: #e7e5e4;
+}
+.progreso li.hecho { color: var(--tinta); }
+.progreso li.hecho::before { background: var(--naranja-fuerte); }
+
+.pedido__cancelado { margin: 0 20px 16px; padding: 10px 14px; border-radius: 10px; background: #fee2e2; color: #7f1d1d; font-size: 0.9rem; }
+
+/* Detalle */
+.pedido__detalle summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer;
+  padding: 12px 20px; border-top: 1px solid #f0efed; font-weight: 600; color: var(--naranja-fuerte); list-style: none;
+}
+.pedido__detalle summary::-webkit-details-marker { display: none; }
+.pedido__detalle summary::after {
+  content: ""; width: 10px; height: 10px; border: solid currentColor; border-width: 0 2px 2px 0;
+  transform: rotate(45deg); margin-top: -4px; transition: transform 0.15s;
+}
+.pedido__detalle[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.pedido__detalle summary:hover { background: var(--gris-fondo); }
+
+.pedido__cuerpo { padding: 4px 20px 20px; }
+.pedido__cuerpo .lineas { margin-bottom: 8px; }
+.pedido__cuerpo .linea { grid-template-columns: 1fr auto; }
+.pedido__pago { margin: 14px 0 0; font-size: 0.88rem; color: var(--gris-texto); overflow-wrap: anywhere; }
+
+@media (max-width: 520px) {
+  .pedido__cabecera { grid-template-columns: 1fr; }
+  .pedido__total { text-align: left; }
+  .progreso li { font-size: 0.68rem; }
+}
+
+.pedido__acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 0 20px 16px; }
+.pedido__acciones:empty { display: none; padding: 0; }
+.pedido__aviso { flex: 1 1 100%; margin: 0; padding: 10px 14px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; }
+.pedido__aviso--SOLICITADA { background: #fef3c7; color: #78350f; }
+.pedido__aviso--APROBADA { background: #e7f6ec; color: #14532d; }
+.pedido__aviso--RECHAZADA { background: #fee2e2; color: #7f1d1d; }
+.estado--DEVUELTO { background: #fee2e2; color: #7f1d1d; }

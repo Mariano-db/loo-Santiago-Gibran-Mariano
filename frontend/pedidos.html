@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis pedidos · A-Store Anáhuac Cancún</title>
+  <script src="js/guardia.js"></script>
+  <link rel="icon" type="image/webp" href="img/logos/A%20naranja.webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/pedidos.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="tienda pago">
+  <header class="barra barra--simple">
+    <a class="barra__logo" href="dashboard.html" aria-label="A-Store, volver a la tienda">
+      <img src="img/logos/logoAnahuac1.png" alt="A-Store" width="786" height="209">
+    </a>
+    <a class="volver" href="dashboard.html">← Volver a la tienda</a>
+  </header>
+
+  <main class="pago__principal" id="contenido">
+    <div aria-hidden="true">
+      <div class="esq-cabecera"><div class="esq esq--titulo"></div></div>
+      <div class="esq-lista"><div class="esq-tarjeta"><div class="esq esq--linea esq--media"></div><div class="esq esq--linea esq--corta"></div><div class="esq esq--barra"></div></div><div class="esq-tarjeta"><div class="esq esq--linea esq--media"></div><div class="esq esq--linea esq--corta"></div><div class="esq esq--barra"></div></div><div class="esq-tarjeta"><div class="esq esq--linea esq--media"></div><div class="esq esq--linea esq--corta"></div><div class="esq esq--barra"></div></div></div>
+    </div>
+    <p class="solo-lector" role="status">Cargando tus pedidos…</p>
+  </main>
+
+  <div class="avisos" id="avisos" popover="manual" aria-live="polite" role="status"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utilidades.js"></script>
+  <script src="js/pedidos.js"></script>
+</body>
+</html>
